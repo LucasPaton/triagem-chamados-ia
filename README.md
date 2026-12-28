@@ -1,7 +1,7 @@
-<p align="center"><img src="docs/banner.svg" width="100%" alt="TriagIA: triagem automática de chamados com IA e plano B por regras"></p>
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Triagem de Chamados com IA: triagem automática de chamados com IA e plano B por regras"></p>
 
 <p align="center">
-  <a href="https://github.com/LucasPaton/triagia-chamados-n8n/actions/workflows/ci.yml"><img src="https://github.com/LucasPaton/triagia-chamados-n8n/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/LucasPaton/triagem-chamados-ia/actions/workflows/ci.yml"><img src="https://github.com/LucasPaton/triagem-chamados-ia/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/n8n_1.123-1E1B3A?style=flat-square&logo=n8n&logoColor=A78BFA" alt="n8n 1.123">
   <img src="https://img.shields.io/badge/Python_3.12-1E1B3A?style=flat-square&logo=python&logoColor=A78BFA" alt="Python 3.12">
   <img src="https://img.shields.io/badge/FastAPI-1E1B3A?style=flat-square&logo=fastapi&logoColor=A78BFA" alt="FastAPI">
@@ -67,8 +67,8 @@ flowchart LR
 Requisito: Docker com Docker Compose.
 
 ```bash
-git clone https://github.com/LucasPaton/triagia-chamados-n8n.git
-cd triagia-chamados-n8n
+git clone https://github.com/LucasPaton/triagem-chamados-ia.git
+cd triagem-chamados-ia
 docker compose up -d --build --wait
 ./scripts/teste_ponta_a_ponta.sh
 ```
