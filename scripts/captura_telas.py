@@ -17,9 +17,9 @@ N8N = os.environ.get("N8N_URL", "http://localhost:5678")
 FLUXO = "TriagemChamados1"
 # Conta descartável do n8n de laboratório, criada só dentro do CI, com senha gerada a cada execução.
 DONO = {
-    "email": "lab@triagia.test",
+    "email": "lab@triagem.test",
     "firstName": "Lab",
-    "lastName": "TriagIA",
+    "lastName": "Triagem",
     "password": "Lab" + secrets.token_hex(8) + "7",  # o n8n exige maiúscula e número
 }
 CHAMADO = {

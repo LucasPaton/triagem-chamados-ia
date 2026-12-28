@@ -1,6 +1,6 @@
 {
   "id": "TriagemChamados1",
-  "name": "TriagIA: triagem de chamados",
+  "name": "Triagem de Chamados com IA: triagem de chamados",
   "active": false,
   "settings": { "executionOrder": "v1" },
   "nodes": [
